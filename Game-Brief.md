@@ -2,81 +2,53 @@
 
 ## Game Level Requirements
 
-Describe the playable experience that will be developed. Establish the scope of the game, including the number of levels, expected gameplay duration, primary objectives, and required player interactions.
+- **Minimum of 1 playable level:** A community park divided into multiple sections that players clean and unlock through progression.
+- **Third-Person Controller:** Standard third-person view for navigating the park.
+- **Collection Mechanics:** Players explore the park, pick up trash bags, and carry a limited number of items at a time.
+- **Trash Disposal:** Players deposit collected trash into designated bins. Recyclable items can be sorted for bonus points.
+- **Progression:** Completing the cleanup objectives in one section unlocks access to the next section of the park.
+- **HUD:** Displays the number of trash items collected, remaining trash, and cleanup progress.
+- **Audio:** Ambient park sounds, music playing from an in-world radio, and sound effects for picking up and disposing of trash.
+- **Menus / End Scenes:** Main menu with Play and Quit options, and a results screen showing cleanup progress, total trash collected, and options to restart or quit.
 
-The game will:
+## Game Objects (High-Level)
 
-* **[Requirement 1]:** [Describe a required gameplay feature, mechanic, or player interaction.]
-* **[Requirement 2]:** [Describe a required gameplay feature, mechanic, or player interaction.]
-* **[Requirement 3]:** [Describe a required gameplay feature, mechanic, or player interaction.]
-* **[Requirement 4]:** [Describe a required gameplay feature, mechanic, or player interaction.]
-* **[Requirement 5]:** [Describe a required gameplay feature, mechanic, or player interaction.]
-* **[Requirement 6]:** [Describe required user interface elements, feedback, or information displayed to the player.]
-* **[Requirement 7]:** [Describe how the game tracks, saves, or manages relevant player progress or performance.]
-* **[Requirement 8]:** [Describe the conditions for completing, winning, or losing the game.]
-* **[Requirement 9]:** [Describe how the game communicates completion and transitions between gameplay states or scenes.]
-
-Requirements should describe observable gameplay features and expected behavior rather than implementation details alone. Include enough information to establish what the finished prototype must accomplish.
-
-## Game Objects
-
-Identify the primary game objects, interactive elements, and supporting systems required to deliver the intended gameplay experience.
-
-| Object Type | Purpose |
-|---|---|
-| **[Object / System 1]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
-| **[Object / System 2]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
-| **[Object / System 3]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
-| **[Object / System 4]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
-| **[Object / System 5]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
-| **[Object / System 6]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
-
-Specific objects, behaviors, and visual presentation may be adapted to support the game's premise, theme, and intended player experience, provided all required gameplay features and technical systems are implemented.
+- **Trash Bags / Litter:** Collectible objects scattered throughout the park.
+- **Trash / Recycling Bins:** Designated disposal points for collected items.
+- **Player Character:** Third-person character who explores the park and collects trash.
+- **Park Environment:** Grassy areas, walking paths, gardens, playgrounds, benches, fountains, and other environmental objects.
+- **Gates / Barriers:** Control access to park sections and open when cleanup objectives are completed.
+- **Audio Sources:** Ambient park sounds, an in-world radio playing background music, and pickup/disposal sound effects.
+- **HUD / Progress System:** Displays collection counts, cleanup progress, and section completion.
 
 ## Game Controls
 
-Describe how players interact with the game. Identify the input devices and controls required to perform the primary gameplay actions.
-
 | Action | Input |
 |---|---|
-| **[Action 1]** | [Keyboard / Mouse / Gamepad input] |
-| **[Action 2]** | [Keyboard / Mouse / Gamepad input] |
-| **[Action 3]** | [Keyboard / Mouse / Gamepad input] |
-| **[Action 4]** | [Keyboard / Mouse / Gamepad input] |
+| **Movement** | WASD |
+| **Camera** | Mouse movement |
+| **Interact / Pick Up Trash** | E |
+| **Pause / Menu** | ESC |
 
-Controls should be intuitive, consistent, and responsive. Describe any additional control requirements, restrictions, or expected behaviors that are important to the gameplay experience.
+Controls should be simple and consistent, allowing players to move around the park, collect trash, and interact with disposal bins and other objects.
 
 ## Game Flow
 
 ### Scene Flow
 
-Describe the scenes required for the game and how they contribute to the overall player experience.
-
 | Scene | Purpose |
 |---|---|
-| **[Scene 1]** | [Describe the scene's purpose, functionality, and available player interactions.] |
-| **[Scene 2]** | [Describe the scene's purpose, functionality, and available player interactions.] |
-| **[Scene 3]** | [Describe the scene's purpose, functionality, and available player interactions.] |
+| **Start Screen** | Displays the game title and options to Play or Quit. |
+| **Main Gameplay** | Provides the playable park environment where players explore, collect trash, and clean designated sections. |
+| **End Screen** | Displays total trash collected, cleanup progress, and options to Restart or Quit. |
 
-> [!NOTE]
-> Document any provided scenes, packages, frameworks, or other resources that must be incorporated into the project. Clearly identify any supplied components whose design or functionality falls outside the scope of the development requirements.
+> **Note:** The project may use provided third-person controller assets, environment packages, or other starter resources. Any supplied components that are outside the scope of development should be documented separately.
 
 ### Gameplay Flow
 
-Describe the sequence of events and player interactions that make up the primary gameplay experience, from starting the game through completing or ending a play session.
-
-1. **[Stage 1]:** [Describe how the gameplay experience begins and what the player encounters.]
-2. **[Stage 2]:** [Describe the player's primary actions and interactions.]
-3. **[Stage 3]:** [Describe how the player progresses through the gameplay experience.]
-4. **[Stage 4]:** [Describe any additional challenges, interactions, or gameplay events.]
-5. **[Stage 5]:** [Describe how the player reaches the game's primary objective or completion conditions.]
-6. **[Stage 6]:** [Describe how the game resolves the experience, communicates the outcome, and transitions to the next state or scene.]
-
----
-
-> [!TIP]
-> **Game Brief Guidelines**
->
-> The Game Brief establishes what the development team is expected to build. Requirements should be specific enough that someone can understand the expected functionality and determine whether it has been implemented successfully.
->
-> Keep this document focused on the scope and expected behavior of the game. Detailed explanations of individual mechanics, systems, object behaviors, and technical implementations should be documented in their respective wiki sections.
+1. **Start Game:** The player begins in the first section of the park and receives an introduction to the cleanup objective.
+2. **Explore Park:** The player explores the environment to locate discarded trash and collectible items.
+3. **Collect Trash:** The player picks up trash bags and carries a limited number of items at a time.
+4. **Dispose of Trash:** The player brings collected items to designated bins. Sorting recyclable items correctly can award bonus points.
+5. **Unlock New Areas:** Once the cleanup objective for a section is complete, the next section of the park becomes accessible.
+6. **Complete Cleanup:** The player cleans all park sections and reaches the end screen, which displays cleanup results and provides options to restart or quit.
