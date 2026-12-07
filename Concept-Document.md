@@ -47,20 +47,20 @@ The ultimate goal is to transform the neglected park into a clean, beautiful, an
 - **Progress:** Once the required amount of trash is collected, open the gate and access new park sections.
 - **Repeat:** the process until the entire park is restored.
 
-# **Creative Direction**
+## **Creative Direction**
 
-## **Premise**
+### **Premise**
 
 You are a young park volunteer who has been given an important mission: help restore a neighborhood park that has become cluttered with litter. Armed with a willingness to help and a little determination, you must explore the park, collect discarded trash bags, and make sure everything gets placed in the proper bins. As you clean each area, new sections of the park become accessible, revealing more places to explore and restore. You'll discover hidden trash, organize your collections, and watch the park become a beautiful place for everyone to enjoy. Every piece of trash you collect brings the park one step closer to being clean again!
 
-## **Setting / Theme**
+### **Setting / Theme**
 
 - **Theme:** Environmental care, community involvement, and cheerful exploration
 - **Style:** Bright, colorful, playful, and approachable visuals designed for children ages 6–10
 - **Environment:** A stylized community park featuring grassy areas, walking paths, gardens, playgrounds, benches, fountains, and other familiar outdoor spaces. The park is divided into smaller sections that gradually become accessible as players complete cleanup objectives.
 - **Atmosphere:** Friendly, welcoming, and positive. The park should feel like a fun place to explore, with a noticeable transformation as each area is cleaned.
 
-## **Art Style**
+### **Art Style**
 
 - Low-poly, stylized 3D visuals designed to be colorful, friendly, and easy for children to understand
 - Bright, saturated colors with a natural palette of greens, blues, yellows, and colorful flowers
@@ -70,9 +70,9 @@ You are a young park volunteer who has been given an important mission: help res
 - Cheerful environmental details, including oversized flowers, rounded trees, colorful playground equipment, and friendly park decorations
 - Stylized lighting and shadows that create a warm, sunny atmosphere
 
-## **Sample Concept Art**
+#### **Sample Concept Art**
 
-*Park Clean-Up Sample Concept Art*
+<img src="https://github.com/CSG-3013/GDC-CollectionGame/blob/main/imgs/Gemini-ParkCleanUp-ConceptArt.png" alt="concept art" width="600px" height="auto">
 
 ### **Audio Direction**
 - **Ambient Sounds:** Natural park sounds, including birds chirping, wind blowing, and leaves rustling, create a peaceful outdoor atmosphere.
@@ -80,7 +80,7 @@ You are a young park volunteer who has been given an important mission: help res
 - **Sound Effects:** Distinct, satisfying sounds play when the player picks up trash and deposits it into the appropriate bins.
 - **Audio Feedback:** Positive sounds reinforce successful cleanup actions and completion of park sections.
 
-## **Additional Creative Considerations**
+### **Additional Creative Considerations**
 - **Tone:** Cheerful, wholesome, and encouraging. The game should feel like a fun community activity rather than a lesson or chore. Avoid making players feel guilty about the environment or punishing them for mistakes.
 - **Gameplay Philosophy:** Emphasize exploration, collection, organization, and visible progress. Keep interactions simple and objectives easy to understand for children ages 6–10.
 - **Progression:** Divide the park into manageable sections. Completing cleanup objectives unlocks new areas and gives players a sense of accomplishment as the park gradually becomes more beautiful.
