@@ -24,6 +24,3 @@
 - [Project Organization](Project-Organization)
 - [Asset Naming Conventions](Asset-Naming-Conventions)
 - [Coding Standards](Coding-Standards)
-- [Art & Asset Pipeline](Art-Asset-Pipeline)
-- [Audio Pipeline](Audio-Pipeline)
-- [Build & Deployment Pipeline](Build-Deployment-Pipeline)
