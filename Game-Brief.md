@@ -1,10 +1,4 @@
-
-# 📝 [Game Title] - Game Brief
-
-> [!NOTE]
-> This Game Brief is an extension of the **[Concept Document](Concept-Document)**. Review the Concept Document and **[Player Persona(s)](Player-Persona)** before defining the game's requirements.
->
-> The Game Brief translates the game's concept and intended player experience into a more concrete description of what will be developed. It establishes the scope, required features, gameplay expectations, controls, and overall game flow.
+[See Concept Document](Concept-Document)
 
 ## Game Level Requirements
 
